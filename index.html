@@ -163,7 +163,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
 
       <div id="con-fechas">
       <label>¿Querés aprovechar un fin de semana largo? <small>(opcional)</small>
-        <select name="largo"><option value="">No, elijo las fechas yo</option><option value="0">Navidad: 25/12 al 27/12/2026 (3 días)</option><option value="1">Año Nuevo: 01/01 al 03/01/2027 (3 días)</option><option value="2">Carnaval: 06/02 al 09/02/2027 (4 días)</option><option value="3">Viernes Santo: 26/03 al 28/03/2027 (3 días)</option><option value="4">Malvinas: 02/04 al 04/04/2027 (3 días)</option><option value="5">Día de la Bandera y Paso a la Inmortalidad de Güemes: 19/06 al 21/06/2027 (3 días)</option><option value="6">Día de la Independencia: 09/07 al 11/07/2027 (3 días)</option><option value="7">Paso a la Inmortalidad de San Martín: 14/08 al 16/08/2027 (3 días)</option><option value="8">Día de la Diversidad Cultural: 09/10 al 11/10/2027 (3 días)</option></select></label>
+        <select name="largo"><option value="">No, elijo las fechas yo</option><option value="0">Año Nuevo: 01/01 al 03/01/2027 (3 días)</option><option value="1">Carnaval: 06/02 al 09/02/2027 (4 días)</option><option value="2">Viernes Santo: 26/03 al 28/03/2027 (3 días)</option><option value="3">Malvinas: 02/04 al 04/04/2027 (3 días)</option><option value="4">Día de la Bandera y Paso a la Inmortalidad de Güemes: 19/06 al 21/06/2027 (3 días)</option><option value="5">Día de la Independencia: 09/07 al 11/07/2027 (3 días)</option><option value="6">Paso a la Inmortalidad de San Martín: 14/08 al 16/08/2027 (3 días)</option><option value="7">Día de la Diversidad Cultural: 09/10 al 11/10/2027 (3 días)</option></select></label>
       <div class="fila">
         <label>¿Cuándo te vas? <small>(ida)</small>
           <input type="date" name="ida" required></label>
@@ -277,7 +277,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
   (function () {
     const ENVIO = "https://docs.google.com/forms/d/e/1FAIpQLSdFwOT9AW2EPzU9_yauluD4TgGjDThLZ9smQIUkgV6__ZzRXQ/formResponse";
     const C = {"nombre": "entry.1104161098", "mail": "entry.1118946929", "origen": "entry.1753143682", "destino": "entry.1063469825", "desde": "entry.991990980", "hasta": "entry.556212042", "dias": "entry.573026772", "escalas": "entry.1066561259", "precio": "entry.571419025", "equipaje": "entry.2031461130", "visa": "entry.273587639", "resumen": "entry.118961966"};
-    const LARGOS = [{"inicio": "2026-12-25", "fin": "2026-12-27", "dias": 3, "nombre": "Navidad"}, {"inicio": "2027-01-01", "fin": "2027-01-03", "dias": 3, "nombre": "Año Nuevo"}, {"inicio": "2027-02-06", "fin": "2027-02-09", "dias": 4, "nombre": "Carnaval"}, {"inicio": "2027-03-26", "fin": "2027-03-28", "dias": 3, "nombre": "Viernes Santo"}, {"inicio": "2027-04-02", "fin": "2027-04-04", "dias": 3, "nombre": "Malvinas"}, {"inicio": "2027-06-19", "fin": "2027-06-21", "dias": 3, "nombre": "Día de la Bandera y Paso a la Inmortalidad de Güemes"}, {"inicio": "2027-07-09", "fin": "2027-07-11", "dias": 3, "nombre": "Día de la Independencia"}, {"inicio": "2027-08-14", "fin": "2027-08-16", "dias": 3, "nombre": "Paso a la Inmortalidad de San Martín"}, {"inicio": "2027-10-09", "fin": "2027-10-11", "dias": 3, "nombre": "Día de la Diversidad Cultural"}];
+    const LARGOS = [{"inicio": "2027-01-01", "fin": "2027-01-03", "dias": 3, "nombre": "Año Nuevo"}, {"inicio": "2027-02-06", "fin": "2027-02-09", "dias": 4, "nombre": "Carnaval"}, {"inicio": "2027-03-26", "fin": "2027-03-28", "dias": 3, "nombre": "Viernes Santo"}, {"inicio": "2027-04-02", "fin": "2027-04-04", "dias": 3, "nombre": "Malvinas"}, {"inicio": "2027-06-19", "fin": "2027-06-21", "dias": 3, "nombre": "Día de la Bandera y Paso a la Inmortalidad de Güemes"}, {"inicio": "2027-07-09", "fin": "2027-07-11", "dias": 3, "nombre": "Día de la Independencia"}, {"inicio": "2027-08-14", "fin": "2027-08-16", "dias": 3, "nombre": "Paso a la Inmortalidad de San Martín"}, {"inicio": "2027-10-09", "fin": "2027-10-11", "dias": 3, "nombre": "Día de la Diversidad Cultural"}];
     const FERIADOS = [["2026-12-25", "Navidad"], ["2027-01-01", "Año Nuevo"], ["2027-02-08", "Carnaval"], ["2027-02-09", "Carnaval"], ["2027-03-24", "Día de la Memoria"], ["2027-03-26", "Viernes Santo"], ["2027-04-02", "Malvinas"], ["2027-05-01", "Día del Trabajador"], ["2027-05-25", "Revolución de Mayo"], ["2027-06-20", "Día de la Bandera"], ["2027-06-21", "Paso a la Inmortalidad de Güemes"], ["2027-07-09", "Día de la Independencia"], ["2027-08-16", "Paso a la Inmortalidad de San Martín"], ["2027-10-11", "Día de la Diversidad Cultural"], ["2027-11-20", "Día de la Soberanía Nacional"], ["2027-12-08", "Inmaculada Concepción"], ["2027-12-25", "Navidad"], ["2028-01-01", "Año Nuevo"]];
     const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
     // Dar de baja: el link del mail trae ?baja=CODIGO
@@ -439,7 +439,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
   </script>
 
   <h2>Los viajes que estamos vigilando</h2>
-  <p class="sub">Último precio encontrado: 24/12/2026 a las 22:23 (hora de Argentina).</p>
+  <p class="sub">Último precio encontrado: 25/12/2026 a las 09:18 (hora de Argentina).</p>
   <section class="tarjeta">
     <header><h3>Viaje de Fabri</h3><span class="ruta">Buenos Aires → Tokio</span></header>
     <p class="detalle">Sale entre el 01/02/2028 y el 29/02/2028 · se queda 28 días · hasta 2 escalas · Mochila + valija de mano + valija grande</p>
@@ -537,17 +537,17 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
         con ITA (directo a la ida).</div>
     </div>
     
-    <p class="detalle">📆 El mes más barato hasta ahora: <b>abril</b></p><ul class="meses"><li class="top"><b>Abril 2027</b><span>USD 1425</span><small>ida 28/04</small></li><li class=""><b>Mayo 2027</b><span>USD 1490</span><small>ida 03/05</small></li></ul>
+    <p class="detalle">📆 El mes más barato hasta ahora: <b>abril</b></p><ul class="meses"><li class="top"><b>Abril 2027</b><span>USD 1425</span><small>ida 28/04</small></li><li class=""><b>Mayo 2027</b><span>USD 1490</span><small>ida 02/05</small></li></ul>
     
     <figure class="grafico">
       <figcaption>Cómo fue cambiando el precio más barato</figcaption>
       <svg viewBox="0 0 600 160" role="img" aria-label="Evolución del precio más barato">
         <line x1="34" y1="136" x2="566" y2="136" class="eje"/>
-        <polyline points="34.0,97.9 47.0,88.5 60.0,107.4 72.9,78.9 85.9,118.4 98.9,97.9 111.9,66.6 124.8,86.1 137.8,76.7 150.8,88.5 163.8,34.0 176.7,79.0 189.7,117.0 202.7,107.5 215.7,107.5 228.6,64.9 241.6,98.1 254.6,98.1 267.6,107.5 280.5,107.5 293.5,107.5 306.5,76.8 319.5,107.5 332.4,136.0 345.4,128.0 358.4,107.5 371.4,118.7 384.3,107.7 397.3,117.0 410.3,117.1 423.3,107.7 436.2,107.7 449.2,98.1 462.2,107.7 475.2,108.0 488.1,117.1 501.1,79.3 514.1,117.3 527.1,107.7 540.0,117.3 553.0,88.8 566.0,88.8" class="linea"/>
-        <circle cx="332.4" cy="136.0" r="4" class="punto"/>
-        <text x="332.4" y="127.0" text-anchor="middle" class="etiqueta">USD 1298</text>
+        <polyline points="34.0,97.9 46.7,88.5 59.3,107.4 72.0,78.9 84.7,118.4 97.3,97.9 110.0,66.6 122.7,86.1 135.3,76.7 148.0,88.5 160.7,34.0 173.3,79.0 186.0,117.0 198.7,107.5 211.3,107.5 224.0,64.9 236.7,98.1 249.3,98.1 262.0,107.5 274.7,107.5 287.3,107.5 300.0,76.8 312.7,107.5 325.3,136.0 338.0,128.0 350.7,107.5 363.3,118.7 376.0,107.7 388.7,117.0 401.3,117.1 414.0,107.7 426.7,107.7 439.3,98.1 452.0,107.7 464.7,108.0 477.3,117.1 490.0,79.3 502.7,117.3 515.3,107.7 528.0,117.3 540.7,88.8 553.3,88.8 566.0,107.7" class="linea"/>
+        <circle cx="325.3" cy="136.0" r="4" class="punto"/>
+        <text x="325.3" y="127.0" text-anchor="middle" class="etiqueta">USD 1298</text>
         <text x="34" y="154" class="dia">06/11</text>
-        <text x="566" y="154" text-anchor="end" class="dia">24/12</text>
+        <text x="566" y="154" text-anchor="end" class="dia">25/12</text>
       </svg>
     </figure>
     <div class="tabla">
@@ -562,6 +562,14 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
           
           
           <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+FCO+on+2027-04-28+through+2027-05-28+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
+        </tr>
+        <tr>
+          <td class="num">02/05 → 01/06<br><small>🇦🇷 Revolución de Mayo</small></td>
+          <td class="num"><b>USD 1490</b></td>
+          <td>ITA<br><small>directo a la ida</small></td>
+          
+          
+          <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+FCO+on+2027-05-02+through+2027-06-01+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
         </tr>
         <tr>
           <td class="num">03/05 → 02/06<br><small>🇦🇷 Revolución de Mayo</small></td>
@@ -594,14 +602,6 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
           
           
           <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+FCO+on+2027-05-04+through+2027-06-03+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
-        </tr>
-        <tr>
-          <td class="num">02/05 → 01/06<br><small>🇦🇷 Revolución de Mayo</small></td>
-          <td class="num"><b>USD 1634</b></td>
-          <td>ITA<br><small>directo a la ida</small></td>
-          
-          
-          <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+FCO+on+2027-05-02+through+2027-06-01+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
         </tr></tbody>
       </table>
     </div>
@@ -615,7 +615,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
   <footer>
     Precios en dólares, ida y vuelta, por persona, clase económica, impuestos incluidos, según Google Flights.
     Pueden cambiar en cualquier momento: confirmá siempre en la página de la aerolínea antes de comprar.
-    <br>El bot revisó por última vez el 24/12/2026.
+    <br>El bot revisó por última vez el 25/12/2026.
   </footer>
 </main>
 </body>
