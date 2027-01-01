@@ -163,7 +163,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
 
       <div id="con-fechas">
       <label>¿Querés aprovechar un fin de semana largo? <small>(opcional)</small>
-        <select name="largo"><option value="">No, elijo las fechas yo</option><option value="0">Año Nuevo: 01/01 al 03/01/2027 (3 días)</option><option value="1">Carnaval: 06/02 al 09/02/2027 (4 días)</option><option value="2">Viernes Santo: 26/03 al 28/03/2027 (3 días)</option><option value="3">Malvinas: 02/04 al 04/04/2027 (3 días)</option><option value="4">Día de la Bandera y Paso a la Inmortalidad de Güemes: 19/06 al 21/06/2027 (3 días)</option><option value="5">Día de la Independencia: 09/07 al 11/07/2027 (3 días)</option><option value="6">Paso a la Inmortalidad de San Martín: 14/08 al 16/08/2027 (3 días)</option><option value="7">Día de la Diversidad Cultural: 09/10 al 11/10/2027 (3 días)</option></select></label>
+        <select name="largo"><option value="">No, elijo las fechas yo</option><option value="0">Carnaval: 06/02 al 09/02/2027 (4 días)</option><option value="1">Viernes Santo: 26/03 al 28/03/2027 (3 días)</option><option value="2">Malvinas: 02/04 al 04/04/2027 (3 días)</option><option value="3">Día de la Bandera y Paso a la Inmortalidad de Güemes: 19/06 al 21/06/2027 (3 días)</option><option value="4">Día de la Independencia: 09/07 al 11/07/2027 (3 días)</option><option value="5">Paso a la Inmortalidad de San Martín: 14/08 al 16/08/2027 (3 días)</option><option value="6">Día de la Diversidad Cultural: 09/10 al 11/10/2027 (3 días)</option></select></label>
       <div class="fila">
         <label>¿Cuándo te vas? <small>(ida)</small>
           <input type="date" name="ida" required></label>
@@ -277,7 +277,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
   (function () {
     const ENVIO = "https://docs.google.com/forms/d/e/1FAIpQLSdFwOT9AW2EPzU9_yauluD4TgGjDThLZ9smQIUkgV6__ZzRXQ/formResponse";
     const C = {"nombre": "entry.1104161098", "mail": "entry.1118946929", "origen": "entry.1753143682", "destino": "entry.1063469825", "desde": "entry.991990980", "hasta": "entry.556212042", "dias": "entry.573026772", "escalas": "entry.1066561259", "precio": "entry.571419025", "equipaje": "entry.2031461130", "visa": "entry.273587639", "resumen": "entry.118961966"};
-    const LARGOS = [{"inicio": "2027-01-01", "fin": "2027-01-03", "dias": 3, "nombre": "Año Nuevo"}, {"inicio": "2027-02-06", "fin": "2027-02-09", "dias": 4, "nombre": "Carnaval"}, {"inicio": "2027-03-26", "fin": "2027-03-28", "dias": 3, "nombre": "Viernes Santo"}, {"inicio": "2027-04-02", "fin": "2027-04-04", "dias": 3, "nombre": "Malvinas"}, {"inicio": "2027-06-19", "fin": "2027-06-21", "dias": 3, "nombre": "Día de la Bandera y Paso a la Inmortalidad de Güemes"}, {"inicio": "2027-07-09", "fin": "2027-07-11", "dias": 3, "nombre": "Día de la Independencia"}, {"inicio": "2027-08-14", "fin": "2027-08-16", "dias": 3, "nombre": "Paso a la Inmortalidad de San Martín"}, {"inicio": "2027-10-09", "fin": "2027-10-11", "dias": 3, "nombre": "Día de la Diversidad Cultural"}];
+    const LARGOS = [{"inicio": "2027-02-06", "fin": "2027-02-09", "dias": 4, "nombre": "Carnaval"}, {"inicio": "2027-03-26", "fin": "2027-03-28", "dias": 3, "nombre": "Viernes Santo"}, {"inicio": "2027-04-02", "fin": "2027-04-04", "dias": 3, "nombre": "Malvinas"}, {"inicio": "2027-06-19", "fin": "2027-06-21", "dias": 3, "nombre": "Día de la Bandera y Paso a la Inmortalidad de Güemes"}, {"inicio": "2027-07-09", "fin": "2027-07-11", "dias": 3, "nombre": "Día de la Independencia"}, {"inicio": "2027-08-14", "fin": "2027-08-16", "dias": 3, "nombre": "Paso a la Inmortalidad de San Martín"}, {"inicio": "2027-10-09", "fin": "2027-10-11", "dias": 3, "nombre": "Día de la Diversidad Cultural"}];
     const FERIADOS = [["2027-01-01", "Año Nuevo"], ["2027-02-08", "Carnaval"], ["2027-02-09", "Carnaval"], ["2027-03-24", "Día de la Memoria"], ["2027-03-26", "Viernes Santo"], ["2027-04-02", "Malvinas"], ["2027-05-01", "Día del Trabajador"], ["2027-05-25", "Revolución de Mayo"], ["2027-06-20", "Día de la Bandera"], ["2027-06-21", "Paso a la Inmortalidad de Güemes"], ["2027-07-09", "Día de la Independencia"], ["2027-08-16", "Paso a la Inmortalidad de San Martín"], ["2027-10-11", "Día de la Diversidad Cultural"], ["2027-11-20", "Día de la Soberanía Nacional"], ["2027-12-08", "Inmaculada Concepción"], ["2027-12-25", "Navidad"], ["2028-01-01", "Año Nuevo"]];
     const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
     // Dar de baja: el link del mail trae ?baja=CODIGO
@@ -439,7 +439,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
   </script>
 
   <h2>Los viajes que estamos vigilando</h2>
-  <p class="sub">Último precio encontrado: 31/12/2026 a las 19:42 (hora de Argentina).</p>
+  <p class="sub">Último precio encontrado: 01/01/2027 a las 05:27 (hora de Argentina).</p>
   <section class="tarjeta">
     <header><h3>Viaje de Fabri</h3><span class="ruta">Buenos Aires → Tokio</span></header>
     <p class="detalle">Sale entre el 01/02/2028 y el 29/02/2028 · se queda 28 días · hasta 2 escalas · Mochila + valija de mano + valija grande</p>
@@ -450,23 +450,23 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
     <header><h3>Viaje de Julieta</h3><span class="ruta">Buenos Aires → Río de Janeiro</span></header>
     <p class="detalle">Sale entre el 31/12/2026 y el 06/01/2027 · se queda 9 días · solo directos · Mochila + valija de mano</p>
     <div class="destacado">
-      <div><div class="precio">USD 824</div><small>ida y vuelta</small></div>
+      <div><div class="precio">USD 773</div><small>ida y vuelta</small></div>
       <div>🎉 <b>¡Está por debajo de los USD 1000 que quiere pagar!</b><br>
-        Lo más barato ahora: ida el 06/01, vuelta el 15/01,
+        Lo más barato ahora: ida el 04/01, vuelta el 13/01,
         con LATAM (directo a la ida).</div>
     </div>
     
-    <p class="detalle">📆 El mes más barato hasta ahora: <b>enero</b></p><ul class="meses"><li class=""><b>Diciembre 2026</b><span>USD 878</span><small>ida 31/12</small></li><li class="top"><b>Enero 2027</b><span>USD 824</span><small>ida 06/01</small></li></ul>
+    
     
     <figure class="grafico">
       <figcaption>Cómo fue cambiando el precio más barato</figcaption>
       <svg viewBox="0 0 600 160" role="img" aria-label="Evolución del precio más barato">
         <line x1="34" y1="136" x2="566" y2="136" class="eje"/>
-        <polyline points="34.0,128.1 44.2,90.7 54.5,82.6 64.7,71.9 74.9,131.9 85.2,88.6 95.4,89.1 105.6,81.9 115.8,84.0 126.1,122.7 136.3,89.3 146.5,91.9 156.8,90.7 167.0,136.0 177.2,98.6 187.5,75.0 197.7,94.8 207.9,90.7 218.2,106.0 228.4,94.1 238.6,121.5 248.8,64.7 259.1,86.2 269.3,94.3 279.5,65.2 289.8,116.9 300.0,92.4 310.2,107.4 320.5,34.0 330.7,86.2 340.9,91.9 351.2,79.0 361.4,82.1 371.6,92.1 381.8,86.2 392.1,47.3 402.3,100.7 412.5,75.7 422.8,90.7 433.0,72.8 443.2,47.3 453.5,88.3 463.7,90.7 473.9,83.8 484.2,63.6 494.4,55.0 504.6,70.9 514.8,90.7 525.1,72.8 535.3,45.4 545.5,66.9 555.8,79.0 566.0,72.8" class="linea"/>
-        <circle cx="167.0" cy="136.0" r="4" class="punto"/>
-        <text x="167.0" y="127.0" text-anchor="middle" class="etiqueta">USD 585</text>
+        <polyline points="34.0,128.1 44.0,90.7 54.1,82.6 64.1,71.9 74.2,131.9 84.2,88.6 94.2,89.1 104.3,81.9 114.3,84.0 124.3,122.7 134.4,89.3 144.4,91.9 154.5,90.7 164.5,136.0 174.5,98.6 184.6,75.0 194.6,94.8 204.6,90.7 214.7,106.0 224.7,94.1 234.8,121.5 244.8,64.7 254.8,86.2 264.9,94.3 274.9,65.2 284.9,116.9 295.0,92.4 305.0,107.4 315.1,34.0 325.1,86.2 335.1,91.9 345.2,79.0 355.2,82.1 365.2,92.1 375.3,86.2 385.3,47.3 395.4,100.7 405.4,75.7 415.4,90.7 425.5,72.8 435.5,47.3 445.5,88.3 455.6,90.7 465.6,83.8 475.7,63.6 485.7,55.0 495.7,70.9 505.8,90.7 515.8,72.8 525.8,45.4 535.9,66.9 545.9,79.0 556.0,72.8 566.0,91.2" class="linea"/>
+        <circle cx="164.5" cy="136.0" r="4" class="punto"/>
+        <text x="164.5" y="127.0" text-anchor="middle" class="etiqueta">USD 585</text>
         <text x="34" y="154" class="dia">06/11</text>
-        <text x="566" y="154" text-anchor="end" class="dia">31/12</text>
+        <text x="566" y="154" text-anchor="end" class="dia">01/01</text>
       </svg>
     </figure>
     <div class="tabla">
@@ -474,6 +474,14 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
         <thead><tr><th>Ida → vuelta</th><th>Lo más barato</th><th>Aerolínea</th>
           <th></th></tr></thead>
         <tbody>
+        <tr>
+          <td class="num">04/01 → 13/01</td>
+          <td class="num"><b>USD 773</b></td>
+          <td>LATAM<br><small>directo a la ida</small></td>
+          
+          
+          <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+GIG+on+2027-01-04+through+2027-01-13+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
+        </tr>
         <tr>
           <td class="num">06/01 → 15/01</td>
           <td class="num"><b>USD 824</b></td>
@@ -499,28 +507,20 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
           <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+GIG+on+2027-01-02+through+2027-01-11+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
         </tr>
         <tr>
-          <td class="num">04/01 → 13/01</td>
-          <td class="num"><b>USD 875</b></td>
-          <td>British Airways<br><small>directo a la ida</small></td>
-          
-          
-          <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+GIG+on+2027-01-04+through+2027-01-13+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
-        </tr>
-        <tr>
-          <td class="num">31/12 → 09/01<br><small>🇦🇷 Año Nuevo</small></td>
-          <td class="num"><b>USD 878</b></td>
-          <td>Emirates<br><small>directo a la ida</small></td>
-          
-          
-          <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+GIG+on+2026-12-31+through+2027-01-09+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
-        </tr>
-        <tr>
           <td class="num">05/01 → 14/01</td>
           <td class="num"><b>USD 902</b></td>
           <td>British Airways<br><small>directo a la ida</small></td>
           
           
           <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+GIG+on+2027-01-05+through+2027-01-14+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
+        </tr>
+        <tr>
+          <td class="num">03/01 → 12/01</td>
+          <td class="num"><b>USD 965</b></td>
+          <td>LATAM<br><small>directo a la ida</small></td>
+          
+          
+          <td><a href="https://www.google.com/travel/flights?q=Flights+from+EZE+to+GIG+on+2027-01-03+through+2027-01-12+economy&amp;hl=es-419&amp;curr=USD&amp;gl=ar" target="_blank" rel="noopener">Ver en Google</a></td>
         </tr></tbody>
       </table>
     </div>
@@ -615,7 +615,7 @@ footer { color:var(--suave); font-size:.85rem; margin-top:28px; }
   <footer>
     Precios en dólares, ida y vuelta, por persona, clase económica, impuestos incluidos, según Google Flights.
     Pueden cambiar en cualquier momento: confirmá siempre en la página de la aerolínea antes de comprar.
-    <br>El bot revisó por última vez el 31/12/2026.
+    <br>El bot revisó por última vez el 01/01/2027.
   </footer>
 </main>
 </body>
